@@ -98,6 +98,52 @@ Please confirm availability and payment details.`;
 window.open("https://wa.me/2349024493433?text="+encodeURIComponent(message),"_blank");
 });
 </script>
+  
+<section class="gallery-section" id="gallery">
+  <h2>Our Nail Gallery</h2>
+  <p>Beautiful nails, perfectly styled and pressed.</p>
+
+  <div class="gallery-grid">
+    <img src="images/IMG_0694.jpeg" alt="Nail design">
+    <img src="images/IMG_1821.jpeg" alt="Nail design">
+    <img src="images/IMG_3262.jpeg" alt="Nail design">
+    <img src="images/IMG_3278.jpeg" alt="Nail design">
+    <img src="images/IMG_3360.jpeg" alt="Nail design">
+    <img src="images/IMG_3804.jpeg" alt="Nail design">
+    <img src="images/IMG_3881.jpeg" alt="Nail design">
+    <img src="images/IMG_3954.jpeg" alt="Nail design">
+    <img src="images/IMG_4093.jpeg" alt="Nail design">
+    <img src="images/IMG_8889.jpeg" alt="Nail design">
+  </div>
+</section>
+
+<style>
+.gallery-section {
+  padding: 40px 15px;
+  text-align: center;
+}
+
+.gallery-section h2 {
+  color: #b08d57;
+  font-size: 28px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  max-width: 900px;
+  margin: 25px auto;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+</style>
+
 </body>
 <section class="payment-section">
   <h2>Secure Your Appointment</h2>
