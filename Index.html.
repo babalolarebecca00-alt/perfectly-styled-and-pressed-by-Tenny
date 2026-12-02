@@ -1,1 +1,106 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perfectly Styled & Pressed by Tenny</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090909;color:#fff;font-family:Arial,sans-serif}
+header{text-align:center;padding:40px 18px 25px;border-bottom:1px solid #b99548}
+.logo{color:#d6b568;font-size:30px;font-weight:bold;letter-spacing:2px}
+.tag{color:#d6b568;font-size:12px;letter-spacing:3px;margin-top:10px}
+main{max-width:520px;margin:25px auto;padding:22px}
+h1{color:#d6b568;text-align:center;font-size:27px}
+.intro{text-align:center;color:#ccc;line-height:1.7;font-size:14px}
+h2{color:#d6b568;font-size:19px;margin-top:30px}
+label{display:block;margin:17px 0 8px;color:#e4c985;font-size:14px}
+input,select,textarea{width:100%;padding:14px;background:#171717;border:1px solid #66552e;border-radius:5px;color:white;font-size:15px}
+textarea{height:90px;resize:vertical}
+button{width:100%;padding:16px;margin-top:25px;background:#c5a45c;color:#080808;border:0;border-radius:5px;font-weight:bold;font-size:16px;cursor:pointer}
+.note{font-size:12px;color:#bbb;line-height:1.7;text-align:center;margin-top:18px}
+footer{text-align:center;padding:25px;color:#c5a45c;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">PSP BY TENNY</div>
+<div class="tag">WHERE BEAUTY MEETS PERFECTION</div>
+</header>
+<main>
+<h1>Book Your Appointment</h1>
+<p class="intro">Welcome to Perfectly Styled & Pressed by Tenny. Your beauty experience starts here. Select your preferred service and reserve your appointment.</p>
+<h2>Appointment Details</h2>
+<form id="bookingForm">
+<label>Full Name</label>
+<input id="name" type="text" placeholder="Enter your full name" required>
+<label>WhatsApp Phone Number</label>
+<input id="phone" type="tel" placeholder="Your phone number" required>
+<label>Select a Service</label>
+<select id="service" required>
+<option value="">Choose a service</option>
+<option>Nail Extensions (Acrylic)</option>
+<option>Gel Nails</option>
+<option>BIAB / Builder Gel</option>
+<option>Polygel</option>
+<option>Custom Press-on Nails</option>
+<option>Manicure / Pedicure</option>
+<option>Cluster Lashes</option>
+<option>Brow Lamination & Tint</option>
+<option>Hair Braiding</option>
+<option>Frontal Installation</option>
+<option>Wig Revamp</option>
+<option>Hair Sales</option>
+<option>Tooth Gems</option>
+<option>Other Services</option>
+</select>
+<label>Preferred Appointment Date</label>
+<input id="date" type="date" required>
+<label>Preferred Time</label>
+<select id="time" required>
+<option value="">Choose a time</option>
+<option>10:00 AM</option>
+<option>11:00 AM</option>
+<option>12:00 PM</option>
+<option>1:00 PM</option>
+<option>2:00 PM</option>
+<option>3:00 PM</option>
+<option>4:00 PM</option>
+<option>5:00 PM</option>
+<option>6:00 PM</option>
+</select>
+<label>Additional Details / Inspiration</label>
+<textarea id="details" placeholder="Describe your preferred design or any additional information"></textarea>
+<button type="submit">BOOK VIA WHATSAPP</button>
+</form>
+<p class="note">A 30% deposit of your total service charge is required to secure your appointment. Your booking is not confirmed until payment and availability have been verified.</p>
+<p class="note">Opening hours: Tuesday – Saturday, 10AM – 7PM<br>Closed on Mondays.</p>
+</main>
+<footer>PERFECTLY STYLED & PRESSED BY TENNY<br>Luxury • Beauty • Perfection</footer>
+<script>
+document.getElementById("date").min=new Date().toISOString().split("T")[0];
+document.getElementById("bookingForm").addEventListener("submit",function(e){
+e.preventDefault();
+const name=document.getElementById("name").value;
+const phone=document.getElementById("phone").value;
+const service=document.getElementById("service").value;
+const date=document.getElementById("date").value;
+const time=document.getElementById("time").value;
+const details=document.getElementById("details").value;
+const message=`Hello Perfectly Styled & Pressed by Tenny! I would like to book an appointment.
+
+Name: ${name}
+Phone: ${phone}
+Service: ${service}
+Preferred Date: ${date}
+Preferred Time: ${time}
+Additional Details: ${details}
+
+Please confirm availability and payment details.`;
+window.open("https://wa.me/2349024493433?text="+encodeURIComponent(message),"_blank");
+});
+</script>
+</body>
+</html>
+
