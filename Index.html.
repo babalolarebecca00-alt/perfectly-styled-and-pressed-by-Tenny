@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -89,18 +88,17 @@ const date=document.getElementById("date").value;
 const time=document.getElementById("time").value;
 const details=document.getElementById("details").value;
 const message=`Hello Perfectly Styled & Pressed by Tenny! I would like to book an appointment.
-
 Name: ${name}
 Phone: ${phone}
 Service: ${service}
 Preferred Date: ${date}
 Preferred Time: ${time}
 Additional Details: ${details}
-
 Please confirm availability and payment details.`;
 window.open("https://wa.me/2349024493433?text="+encodeURIComponent(message),"_blank");
 });
 </script>
 </body>
 </html>
+
 
