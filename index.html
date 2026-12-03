@@ -307,66 +307,22 @@ footer {
   <h2>BOOK YOUR APPOINTMENT</h2>
 
   <div class="form-card">
-    <form id="bookingForm">
+    <p>
+      Submit your preferred appointment date and time through our online
+      booking form. We will contact you on WhatsApp to confirm availability.
+    </p>
 
-      <label for="name">Full Name</label>
-      <input type="text" id="name" placeholder="Enter your full name" required>
+    <a class="button"
+       href="https://docs.google.com/forms/d/e/1FAIpQLSdbkFEB3TJw2XR5d_h7rjyIedkf0biKtua2rF0nDwuHXrUd-Q/viewform?usp=dialog"
+       target="_blank"
+       rel="noopener noreferrer">
+      BOOK YOUR APPOINTMENT
+    </a>
 
-      <label for="phone">WhatsApp Phone Number</label>
-      <input type="tel" id="phone" placeholder="Enter your phone number" required>
-
-      <label for="service">Select Your Service</label>
-      <select id="service" required>
-        <option value="">Choose a service</option>
-        <option>Acrylic Nails</option>
-        <option>Gel Nails</option>
-        <option>BIAB / Builder Gel</option>
-        <option>Polygel</option>
-        <option>Custom Press-on Nails</option>
-        <option>Manicure</option>
-        <option>Pedicure</option>
-        <option>Cluster Lashes</option>
-        <option>Individual Lash Extensions</option>
-        <option>Brow Lamination / Tint</option>
-        <option>Hair Braiding</option>
-        <option>Frontal Installation</option>
-        <option>Wig Revamp</option>
-        <option>Hair Sales</option>
-        <option>Tooth Gems</option>
-        <option>Other Services</option>
-      </select>
-
-      <label for="date">Preferred Appointment Date</label>
-      <input type="date" id="date" required>
-
-      <label for="time">Preferred Appointment Time</label>
-      <select id="time" required>
-        <option value="">Choose a time</option>
-        <option>10:00 AM</option>
-        <option>11:00 AM</option>
-        <option>12:00 PM</option>
-        <option>1:00 PM</option>
-        <option>2:00 PM</option>
-        <option>3:00 PM</option>
-        <option>4:00 PM</option>
-        <option>5:00 PM</option>
-        <option>6:00 PM</option>
-      </select>
-
-      <label for="details">Additional Details / Inspiration</label>
-      <textarea id="details" placeholder="Tell us more about your preferred design or service. You can also send your inspiration picture on WhatsApp."></textarea>
-
-      <button type="submit" class="submit-button">
-        SUBMIT BOOKING REQUEST
-      </button>
-
-      <p class="note">
-        Submitting this form sends your appointment request to WhatsApp.
-        Your appointment is not confirmed until availability and payment
-        have been verified.
-      </p>
-
-    </form>
+    <p class="note">
+      Your appointment is not confirmed until approved and the 30% deposit
+      has been received.
+    </p>
   </div>
 
   <div class="hours">
@@ -529,34 +485,7 @@ const localToday = new Date(
 
 dateInput.min = localToday;
 
-// Send booking request to WhatsApp.
-document.getElementById("bookingForm").addEventListener("submit", function(event) {
-  event.preventDefault();
 
-  const name = document.getElementById("name").value.trim();
-  const phone = document.getElementById("phone").value.trim();
-  const service = document.getElementById("service").value;
-  const date = document.getElementById("date").value;
-  const time = document.getElementById("time").value;
-  const details = document.getElementById("details").value.trim();
-
-  const message =
-`Hello PSP BY TENNY! I would like to make an appointment.
-
-Full Name: ${name}
-WhatsApp Number: ${phone}
-Service: ${service}
-Preferred Date: ${date}
-Preferred Time: ${time}
-Additional Details: ${details || "None"}
-
-Please confirm availability and payment details. Thank you.`;
-
-  const whatsappURL =
-    "https://wa.me/2349024493433?text=" + encodeURIComponent(message);
-
-  window.open(whatsappURL, "_blank");
-});
 </script>
 
 </body>
